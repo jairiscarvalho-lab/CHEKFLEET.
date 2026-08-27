@@ -1,0 +1,6 @@
+{
+  "appId": "com.checkfleet.app",
+  "appName": "CHECKFLEET",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

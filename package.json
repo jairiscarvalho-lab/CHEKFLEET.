@@ -1,0 +1,13 @@
+{
+  "name": "checkfleet-pwa-cloud",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "android": "npx cap add android && npx cap copy android && npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "latest",
+    "@capacitor/cli": "latest",
+    "@capacitor/android": "latest"
+  }
+}
